@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Política de Privacidade do aplicativo Triunfo — como coletamos, usamos e protegemos seus dados pessoais." />
   <title>Política de Privacidade — Triunfo</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -63,10 +64,16 @@
       margin-bottom: 8px;
     }
 
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin-bottom: 20px;
+    }
+
     table {
       width: 100%;
+      min-width: 480px;
       border-collapse: collapse;
-      margin-bottom: 20px;
       font-size: 14px;
     }
 
@@ -94,12 +101,21 @@
 
     a {
       color: #CCFF00;
+      text-decoration: none;
     }
 
-    .divider {
-      border: none;
+    a:hover,
+    a:focus {
+      text-decoration: underline;
+      outline: none;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
       border-top: 1px solid #2A2E24;
-      margin: 48px 0 0;
+      font-size: 13px;
+      color: #555;
     }
   </style>
 </head>
@@ -113,100 +129,106 @@
     <h2>Introdução</h2>
     <p>Esta Política de Privacidade descreve como o aplicativo Triunfo coleta, usa e protege os dados pessoais de seus usuários.</p>
     <p>O Triunfo é um aplicativo voltado a alunos e personal trainers de academias. Ao utilizar o app, o usuário concorda com o tratamento de dados descrito neste documento, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD) e demais normas aplicáveis.</p>
+    <p>O aplicativo não é destinado a menores de 18 anos. Ao se cadastrar, o usuário declara ter idade igual ou superior a 18 anos ou estar acompanhado de seu responsável legal.</p>
 
     <h2>Dados coletados</h2>
     <p>O aplicativo pode coletar os seguintes dados pessoais:</p>
-    <table>
-      <thead>
-        <tr>
-          <th>Categoria</th>
-          <th>Dados</th>
-          <th>Momento da coleta</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Identificação</td>
-          <td>Nome, e-mail, foto de perfil</td>
-          <td>Cadastro e edição de perfil</td>
-        </tr>
-        <tr>
-          <td>Acesso</td>
-          <td>Senha (armazenada de forma criptografada pelo Firebase Auth)</td>
-          <td>Cadastro e login</td>
-        </tr>
-        <tr>
-          <td>Biométricos / saúde</td>
-          <td>Peso, altura, medidas corporais, fotos de progresso</td>
-          <td>Inserção manual pelo usuário</td>
-        </tr>
-        <tr>
-          <td>Treinos</td>
-          <td>Exercícios realizados, cargas, séries, histórico de treinos</td>
-          <td>Registro de treinos</td>
-        </tr>
-        <tr>
-          <td>Localização</td>
-          <td>Não coletada</td>
-          <td>—</td>
-        </tr>
-        <tr>
-          <td>Dispositivo</td>
-          <td>Identificador de dispositivo (Firebase Cloud Messaging)</td>
-          <td>Notificações push</td>
-        </tr>
-        <tr>
-          <td>Uso</td>
-          <td>Logs de acesso e eventos no app (Firebase Analytics, se ativo)</td>
-          <td>Uso contínuo</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Categoria</th>
+            <th>Dados</th>
+            <th>Momento da coleta</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Identificação</td>
+            <td>Nome, e-mail, foto de perfil</td>
+            <td>Cadastro e edição de perfil</td>
+          </tr>
+          <tr>
+            <td>Acesso</td>
+            <td>Senha (armazenada de forma criptografada pelo Firebase Auth)</td>
+            <td>Cadastro e login</td>
+          </tr>
+          <tr>
+            <td>Dados pessoais sensíveis — saúde</td>
+            <td>Peso, altura, medidas corporais, fotos de progresso</td>
+            <td>Inserção manual pelo usuário</td>
+          </tr>
+          <tr>
+            <td>Treinos</td>
+            <td>Exercícios realizados, cargas, séries, histórico de treinos</td>
+            <td>Registro de treinos</td>
+          </tr>
+          <tr>
+            <td>Localização</td>
+            <td>Não coletada</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>Dispositivo</td>
+            <td>Identificador de dispositivo (Firebase Cloud Messaging)</td>
+            <td>Notificações push</td>
+          </tr>
+          <tr>
+            <td>Uso</td>
+            <td>Logs de acesso e eventos no app (Firebase Analytics)</td>
+            <td>Uso contínuo</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
     <p>Todos os dados são fornecidos diretamente pelo usuário ou gerados a partir de sua interação com o aplicativo.</p>
+    <p>Peso, altura, medidas e fotos de progresso são considerados <strong>dados pessoais sensíveis</strong> nos termos do art. 5º, II da LGPD e recebem tratamento reforçado, sendo acessados apenas pelo próprio usuário e pelo personal trainer a ele vinculado, mediante consentimento expresso.</p>
 
     <h2>Finalidade do tratamento</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>Dado</th>
-          <th>Finalidade</th>
-          <th>Base legal (LGPD)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Nome, e-mail, senha</td>
-          <td>Autenticação e identificação do usuário</td>
-          <td>Execução de contrato (art. 7º, V)</td>
-        </tr>
-        <tr>
-          <td>Foto de perfil</td>
-          <td>Personalização do perfil</td>
-          <td>Consentimento (art. 7º, I)</td>
-        </tr>
-        <tr>
-          <td>Dados biométricos e de saúde</td>
-          <td>Acompanhamento de progresso pelo próprio usuário e pelo personal trainer vinculado</td>
-          <td>Consentimento (art. 7º, I)</td>
-        </tr>
-        <tr>
-          <td>Histórico de treinos</td>
-          <td>Exibição de evolução, recordes e relatórios dentro do app</td>
-          <td>Execução de contrato (art. 7º, V)</td>
-        </tr>
-        <tr>
-          <td>Identificador de dispositivo</td>
-          <td>Envio de notificações push</td>
-          <td>Consentimento (art. 7º, I)</td>
-        </tr>
-        <tr>
-          <td>Logs de uso</td>
-          <td>Melhoria do produto e detecção de erros</td>
-          <td>Legítimo interesse (art. 7º, IX)</td>
-        </tr>
-      </tbody>
-    </table>
-    <p>Os dados de saúde são tratados exclusivamente para a finalidade declarada pelo usuário no momento do cadastro e não são utilizados para fins comerciais ou de publicidade.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Dado</th>
+            <th>Finalidade</th>
+            <th>Base legal (LGPD)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Nome, e-mail, senha</td>
+            <td>Autenticação e identificação do usuário</td>
+            <td>Execução de contrato (art. 7º, V)</td>
+          </tr>
+          <tr>
+            <td>Foto de perfil</td>
+            <td>Personalização do perfil</td>
+            <td>Consentimento (art. 7º, I)</td>
+          </tr>
+          <tr>
+            <td>Dados sensíveis de saúde</td>
+            <td>Acompanhamento de progresso pelo próprio usuário e pelo personal trainer vinculado</td>
+            <td>Consentimento expresso (art. 11, I)</td>
+          </tr>
+          <tr>
+            <td>Histórico de treinos</td>
+            <td>Exibição de evolução, recordes e relatórios dentro do app</td>
+            <td>Execução de contrato (art. 7º, V)</td>
+          </tr>
+          <tr>
+            <td>Identificador de dispositivo</td>
+            <td>Envio de notificações push</td>
+            <td>Consentimento (art. 7º, I)</td>
+          </tr>
+          <tr>
+            <td>Logs de uso</td>
+            <td>Melhoria do produto e detecção de erros</td>
+            <td>Legítimo interesse (art. 7º, IX)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Os dados de saúde não são utilizados para fins comerciais ou de publicidade.</p>
 
     <h2>Compartilhamento de dados</h2>
     <p>O Triunfo não vende dados pessoais. Os dados podem ser compartilhados nas seguintes situações:</p>
@@ -219,14 +241,16 @@
     </ul>
 
     <h2>Direitos do titular</h2>
-    <p>Nos termos da LGPD, o usuário tem direito a:</p>
+    <p>Nos termos do art. 18 da LGPD, o usuário tem direito a:</p>
     <ul>
       <li><strong>Confirmação e acesso:</strong> saber se seus dados são tratados e obter cópia deles.</li>
+      <li><strong>Oposição:</strong> se opor ao tratamento realizado com fundamento em outras bases legais que não o consentimento, em caso de descumprimento da LGPD.</li>
       <li><strong>Correção:</strong> solicitar a atualização de dados incompletos, inexatos ou desatualizados.</li>
       <li><strong>Anonimização, bloqueio ou eliminação:</strong> requerer que dados desnecessários ou tratados em desconformidade sejam anonimizados, bloqueados ou excluídos.</li>
       <li><strong>Portabilidade:</strong> receber seus dados em formato estruturado.</li>
       <li><strong>Revogação do consentimento:</strong> retirar consentimento a qualquer momento, sem prejuízo dos tratamentos realizados anteriormente.</li>
-      <li><strong>Exclusão da conta:</strong> solicitar a exclusão completa da conta e dos dados associados.</li>
+      <li><strong>Exclusão da conta:</strong> solicitar a exclusão completa da conta e dos dados associados, pelo próprio aplicativo ou pelo e-mail de contato.</li>
+      <li><strong>Petição à ANPD:</strong> peticionar à Autoridade Nacional de Proteção de Dados contra o controlador em caso de descumprimento desta política ou da LGPD.</li>
     </ul>
     <p>Para exercer qualquer desses direitos, entre em contato pelo e-mail indicado na seção Contato. As solicitações serão atendidas em até 15 dias úteis.</p>
 
@@ -254,7 +278,9 @@
     <p><strong>E-mail:</strong> <a href="mailto:ismaelmartins919@gmail.com">ismaelmartins919@gmail.com</a></p>
     <p>Esta política pode ser atualizada periodicamente. A data de vigência da versão atual consta no topo do documento. Alterações relevantes serão comunicadas pelo aplicativo ou por e-mail.</p>
 
-    <hr class="divider" />
+    <footer>
+      &copy; 2026 Triunfo. Todos os direitos reservados.
+    </footer>
   </div>
 </body>
 </html>
