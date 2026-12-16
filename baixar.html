@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baixe o Triunfo Fitness</title>
+  <meta name="description" content="Baixe o app Triunfo Fitness na App Store ou no Google Play." />
+  <meta property="og:title" content="Baixe o Triunfo Fitness" />
+  <meta property="og:description" content="Treinos, rotinas e avaliações na palma da mão." />
+  <meta property="og:image" content="https://vangeanc3.github.io/triunfo_site/assets/logo-triunfo.png" />
+  <meta name="theme-color" content="#0B0D0A" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="icon" href="assets/apple-touch-icon.png" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, #1E2610 0%, #0B0D0A 60%);
+      color: #E0E0E0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex; justify-content: center;
+      padding: 48px 20px 40px;
+    }
+    .wrap { width: 100%; max-width: 420px; text-align: center; }
+    .logo { width: 240px; max-width: 75%; margin: 0 auto 28px; display: block; }
+    h1 { font-size: 24px; color: #fff; line-height: 1.3; margin-bottom: 8px; }
+    .sub { color: #A0A0A0; font-size: 15px; margin-bottom: 32px; }
+    .app {
+      background: #161A14; border: 1px solid #262C22; border-radius: 18px;
+      padding: 20px; margin-bottom: 16px; text-align: left;
+    }
+    .app h2 { font-size: 17px; color: #CCFF00; margin-bottom: 4px; }
+    .app p { font-size: 14px; color: #A0A0A0; margin-bottom: 16px; }
+    .btns { display: flex; flex-direction: column; gap: 10px; }
+    .btn {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 14px; border-radius: 12px; font-weight: 600; font-size: 15px;
+      text-decoration: none; border: 1px solid #3A4232; color: #fff; background: transparent;
+    }
+    .btn svg { width: 20px; height: 20px; fill: currentColor; }
+    .btn.main { background: #CCFF00; color: #0B0D0A; border-color: #CCFF00; }
+    .btn.soon { opacity: .45; pointer-events: none; }
+    .btn.hidden { display: none; }
+    footer { margin-top: 28px; font-size: 12px; color: #666; }
+    footer a { color: #888; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="assets/logo-triunfo.png" alt="Triunfo Fitness" />
+    <h1>Seu treino na palma da mão</h1>
+    <p class="sub">Baixe o app e comece agora.</p>
+
+    <div class="app">
+      <h2>Sou aluno</h2>
+      <p>Veja seus treinos, registre cargas e acompanhe sua evolução.</p>
+      <div class="btns" data-app="aluno"></div>
+    </div>
+
+    <div class="app">
+      <h2>Sou personal</h2>
+      <p>Monte rotinas, acompanhe seus alunos e faça avaliações.</p>
+      <div class="btns" data-app="personal"></div>
+    </div>
+
+    <footer><a href="privacy-policy.html">Política de privacidade</a></footer>
+  </div>
+
+  <script>
+    // ===== LINKS DAS LOJAS: troque aqui. Deixe "" para mostrar "em breve". =====
+    var LINKS = {
+      aluno: {
+        android: "https://play.google.com/store/apps/details?id=com.projetotriunfo.aluno",
+        ios: ""
+      },
+      personal: {
+        android: "https://play.google.com/store/apps/details?id=com.projetotriunfo.personal",
+        ios: ""
+      }
+    };
+    // =========================================================================
+
+    var ICONS = {
+      ios: '<svg viewBox="0 0 24 24"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.4-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>',
+      android: '<svg viewBox="0 0 24 24"><path d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2l10-10.2L3.6 1.8zm11.1 11.3 2.8 2.8-11.9 6.8c-.4.2-.8.3-1.1.2l10.2-9.8zm4.2-4.2 2.6 1.5c.8.5.8 1.6 0 2.1l-2.7 1.5-3-3 3.1-2.1zM5.5.6c.3-.1.7 0 1.1.2l11.9 6.8-2.8 2.8L5.5.6z"/></svg>'
+    };
+    var NAMES = { ios: "App Store", android: "Google Play" };
+
+    var ua = navigator.userAgent || "";
+    var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var isAndroid = /Android/i.test(ua);
+    var mine = isIOS ? "ios" : (isAndroid ? "android" : null);
+    // No celular, mostra só a loja do aparelho. No computador, mostra as duas.
+    var order = mine ? [mine] : ["ios", "android"];
+
+    document.querySelectorAll(".btns").forEach(function (box) {
+      var app = LINKS[box.dataset.app];
+      order.forEach(function (store) {
+        var url = app[store];
+        var a = document.createElement("a");
+        a.className = "btn" + (store === mine ? " main" : "") + (url ? "" : " soon");
+        a.href = url || "#";
+        a.innerHTML = ICONS[store] + (url ? "Baixar na " + NAMES[store] : NAMES[store] + " (em breve)");
+        box.appendChild(a);
+      });
+      if (mine) {
+        var other = mine === "ios" ? "android" : "ios";
+        var link = document.createElement("a");
+        link.className = "btn";
+        link.style.cssText = "border:none;padding:4px;font-size:13px;font-weight:400;color:#888";
+        link.href = app[other] || "#";
+        link.textContent = "Usa " + (other === "ios" ? "iPhone" : "Android") + "? Baixar na " + NAMES[other];
+        if (!app[other]) link.classList.add("hidden");
+        box.appendChild(link);
+      }
+    });
+  </script>
+</body>
+</html>
