@@ -2,8 +2,108 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="refresh" content="0; url=privacy-policy.html" />
-  <title>Triunfo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Triunfo Fitness</title>
+  <meta name="description" content="Triunfo Fitness: apps para alunos e personal trainers. Treinos, rotinas, cargas e avaliações em um só lugar." />
+  <meta property="og:title" content="Triunfo Fitness" />
+  <meta property="og:description" content="Treinos, rotinas e avaliações na palma da mão." />
+  <meta property="og:image" content="https://vangeanc3.github.io/triunfo_site/assets/logo-triunfo.png" />
+  <meta name="theme-color" content="#0B0D0A" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="icon" href="assets/apple-touch-icon.png" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, #1E2610 0%, #0B0D0A 60%);
+      color: #E0E0E0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex; justify-content: center;
+      padding: 48px 20px 40px;
+      line-height: 1.5;
+    }
+    .wrap { width: 100%; max-width: 720px; }
+    header { text-align: center; margin-bottom: 40px; }
+    .logo { width: 260px; max-width: 75%; margin: 0 auto 28px; display: block; }
+    h1 { font-size: 30px; color: #fff; line-height: 1.25; margin-bottom: 12px; }
+    h1 span { color: #CCFF00; }
+    .sub { color: #A0A0A0; font-size: 16px; max-width: 520px; margin: 0 auto 28px; }
+    .cta {
+      display: inline-block; padding: 14px 28px; border-radius: 12px;
+      background: #CCFF00; color: #0B0D0A; font-weight: 700; font-size: 15px; text-decoration: none;
+    }
+    .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 40px; }
+    @media (max-width: 600px) { .apps { grid-template-columns: 1fr; } h1 { font-size: 25px; } }
+    .card {
+      background: #161A14; border: 1px solid #262C22; border-radius: 18px; padding: 22px;
+    }
+    .tag { font-size: 12px; font-weight: 700; letter-spacing: .08em; color: #CCFF00; text-transform: uppercase; }
+    .card h2 { font-size: 20px; color: #fff; margin: 6px 0 12px; }
+    .card ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .card li { font-size: 14px; color: #B8B8B8; padding-left: 22px; position: relative; }
+    .card li::before {
+      content: ""; position: absolute; left: 2px; top: 7px; width: 8px; height: 8px;
+      border-radius: 50%; background: #CCFF00;
+    }
+    .section-title { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: #888; text-transform: uppercase; margin-bottom: 12px; }
+    .links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 40px; }
+    @media (max-width: 600px) { .links { grid-template-columns: 1fr; } }
+    .link {
+      display: block; background: #161A14; border: 1px solid #262C22; border-radius: 14px;
+      padding: 16px; text-decoration: none; color: #fff; font-weight: 600; font-size: 15px;
+    }
+    .link small { display: block; color: #888; font-weight: 400; font-size: 13px; margin-top: 2px; }
+    .link:hover, .card:hover { border-color: #3A4232; }
+    .contact { background: #161A14; border: 1px solid #262C22; border-radius: 18px; padding: 22px; margin-bottom: 32px; }
+    .contact p { font-size: 15px; color: #B8B8B8; margin-bottom: 4px; }
+    .contact a { color: #CCFF00; text-decoration: none; }
+    footer { text-align: center; font-size: 12px; color: #666; }
+  </style>
 </head>
-<body></body>
+<body>
+  <div class="wrap">
+    <header>
+      <img class="logo" src="assets/logo-triunfo.png" alt="Triunfo Fitness" />
+      <h1>Treino, acompanhamento e evolução <span>em um só lugar</span></h1>
+      <p class="sub">O Triunfo conecta alunos e personal trainers: rotinas, fichas, cargas e avaliações físicas direto no celular.</p>
+      <a class="cta" href="baixar.html">Baixar o app</a>
+    </header>
+
+    <div class="apps">
+      <div class="card">
+        <div class="tag">App Aluno</div>
+        <h2>Para quem treina</h2>
+        <ul>
+          <li>Veja as fichas que seu personal montou</li>
+          <li>Registre cargas e repetições no treino</li>
+          <li>Acompanhe sua evolução e avaliações</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="tag">App Personal</div>
+        <h2>Para quem prescreve</h2>
+        <ul>
+          <li>Monte periodizações, rotinas e fichas</li>
+          <li>Acompanhe os treinos de cada aluno</li>
+          <li>Faça avaliações físicas e compare resultados</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-title">Links úteis</div>
+    <div class="links">
+      <a class="link" href="baixar.html">Baixar<small>Google Play e App Store</small></a>
+      <a class="link" href="privacy-policy.html">Privacidade<small>Política de privacidade</small></a>
+      <a class="link" href="delete-account.html">Excluir conta<small>Como apagar seus dados</small></a>
+    </div>
+
+    <div class="contact" id="contato">
+      <div class="section-title">Contato</div>
+      <p>E-mail: <a href="mailto:ismaelmartins.dev@gmail.com">ismaelmartins.dev@gmail.com</a></p>
+      <p>Telefone / WhatsApp: <a href="https://wa.me/5591981996033">+55 91 98199-6033</a></p>
+    </div>
+
+    <footer>© 2026 Triunfo Fitness</footer>
+  </div>
+</body>
 </html>
