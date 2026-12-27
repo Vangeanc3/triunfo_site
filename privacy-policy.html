@@ -124,12 +124,12 @@
     <div class="logo">Triunfo</div>
 
     <h1>Política de Privacidade</h1>
-    <p class="meta">Vigência: 8 de dezembro de 2026</p>
+    <p class="meta">Vigência: 4 de janeiro de 2027</p>
 
     <h2>Introdução</h2>
     <p>Esta Política de Privacidade descreve como o aplicativo Triunfo coleta, usa e protege os dados pessoais de seus usuários.</p>
     <p>O Triunfo é um aplicativo voltado a alunos e personal trainers de academias. Ao utilizar o app, o usuário concorda com o tratamento de dados descrito neste documento, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD) e demais normas aplicáveis.</p>
-    <p>O aplicativo não é destinado a menores de 18 anos. Ao se cadastrar, o usuário declara ter idade igual ou superior a 18 anos ou estar acompanhado de seu responsável legal.</p>
+    <p>O aplicativo é só para maiores de 18 anos. Ao se cadastrar, o usuário informa a data de nascimento e declara ter 18 anos ou mais. Contas de menores são encerradas quando identificadas.</p>
 
     <h2>Dados coletados</h2>
     <p>O aplicativo pode coletar os seguintes dados pessoais:</p>
@@ -145,44 +145,59 @@
         <tbody>
           <tr>
             <td>Identificação</td>
-            <td>Nome, e-mail, foto de perfil</td>
+            <td>Nome, e-mail, telefone, data de nascimento, gênero, foto de perfil e, para o personal, CREF</td>
             <td>Cadastro e edição de perfil</td>
           </tr>
           <tr>
             <td>Acesso</td>
-            <td>Senha (armazenada de forma criptografada pelo Firebase Auth)</td>
+            <td>Senha (armazenada de forma criptografada pelo Firebase Auth) ou login com Google</td>
             <td>Cadastro e login</td>
           </tr>
           <tr>
-            <td>Dados pessoais sensíveis — saúde</td>
-            <td>Peso, altura, medidas corporais, fotos de progresso</td>
-            <td>Inserção manual pelo usuário</td>
+            <td>Dados sensíveis: corpo e avaliação</td>
+            <td>Peso, altura, medidas, fotos de evolução, avaliação física, anamnese, dores e lesões informadas</td>
+            <td>Preenchimento pelo aluno ou pelo personal vinculado</td>
+          </tr>
+          <tr>
+            <td>Dados sensíveis: bem-estar</td>
+            <td>Sono, água, humor, hábitos e anotações</td>
+            <td>Preenchimento pelo aluno na aba Bem-estar</td>
+          </tr>
+          <tr>
+            <td>Dados sensíveis: alimentação</td>
+            <td>Intolerâncias, sintomas, remédios e suplementos informados, refeições e testes de alimentos</td>
+            <td>Preenchimento pelo aluno na aba Alimentação</td>
           </tr>
           <tr>
             <td>Treinos</td>
-            <td>Exercícios realizados, cargas, séries, histórico de treinos</td>
+            <td>Exercícios, cargas, séries, recordes, duração e comentários sobre o treino</td>
             <td>Registro de treinos</td>
           </tr>
           <tr>
             <td>Localização</td>
-            <td>Não coletada</td>
-            <td>—</td>
+            <td>Localização aproximada do aparelho, para mostrar academias, atividades e personais por perto. O ponto de atendimento marcado pelo personal aparece no mapa</td>
+            <td>Uso do mapa, com a permissão do aparelho</td>
+          </tr>
+          <tr>
+            <td>Conversas e comunidade</td>
+            <td>Mensagens, clubes, atividades, convites, denúncias e contas bloqueadas</td>
+            <td>Uso do chat e da comunidade</td>
           </tr>
           <tr>
             <td>Dispositivo</td>
-            <td>Identificador de dispositivo (Firebase Cloud Messaging)</td>
-            <td>Notificações push</td>
+            <td>Identificador para envio de notificações e registros de falhas do app</td>
+            <td>Uso contínuo</td>
           </tr>
           <tr>
-            <td>Uso</td>
-            <td>Logs de acesso e eventos no app (Firebase Analytics)</td>
+            <td>Uso do app</td>
+            <td>Telas abertas e ações como concluir um treino, sem dados de saúde, nomes ou textos (Firebase Analytics, sem identificador de publicidade)</td>
             <td>Uso contínuo</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p>Todos os dados são fornecidos diretamente pelo usuário ou gerados a partir de sua interação com o aplicativo.</p>
-    <p>Peso, altura, medidas e fotos de progresso são considerados <strong>dados pessoais sensíveis</strong> nos termos do art. 5º, II da LGPD e recebem tratamento reforçado, sendo acessados apenas pelo próprio usuário e pelo personal trainer a ele vinculado, mediante consentimento expresso.</p>
+    <p>Os dados são fornecidos pelo usuário, registrados pelo personal vinculado a ele ou gerados pelo uso do aplicativo.</p>
+    <p>Os dados de saúde são <strong>dados pessoais sensíveis</strong> (art. 5º, II da LGPD) e só são tratados com autorização destacada, pedida dentro do app. O personal vinculado vê treinos, medidas, avaliações e avisos de dor. <strong>Bem-estar e alimentação são só do aluno</strong> e não aparecem para o personal.</p>
 
     <h2>Finalidade do tratamento</h2>
     <div class="table-wrap">
@@ -207,7 +222,7 @@
           </tr>
           <tr>
             <td>Dados sensíveis de saúde</td>
-            <td>Acompanhamento de progresso pelo próprio usuário e pelo personal trainer vinculado</td>
+            <td>Montar e acompanhar o treino, mostrar a evolução e registrar bem-estar e alimentação</td>
             <td>Consentimento expresso (art. 11, I)</td>
           </tr>
           <tr>
@@ -221,7 +236,17 @@
             <td>Consentimento (art. 7º, I)</td>
           </tr>
           <tr>
-            <td>Logs de uso</td>
+            <td>Localização</td>
+            <td>Mostrar academias, atividades e personais por perto</td>
+            <td>Consentimento (art. 7º, I)</td>
+          </tr>
+          <tr>
+            <td>Conversas, clubes e denúncias</td>
+            <td>Funcionamento do chat e da comunidade, análise de denúncias e segurança</td>
+            <td>Execução de contrato e legítimo interesse (art. 7º, V e IX)</td>
+          </tr>
+          <tr>
+            <td>Uso do app e falhas</td>
             <td>Melhoria do produto e detecção de erros</td>
             <td>Legítimo interesse (art. 7º, IX)</td>
           </tr>
@@ -233,10 +258,12 @@
     <h2>Compartilhamento de dados</h2>
     <p>O Triunfo não vende dados pessoais. Os dados podem ser compartilhados nas seguintes situações:</p>
     <ul>
-      <li><strong>Personal trainer vinculado:</strong> o profissional cadastrado como seu personal tem acesso aos dados de treino, progresso e medidas que o aluno registra no app.</li>
+      <li><strong>Personal trainer vinculado:</strong> o profissional cadastrado como seu personal vê treinos, evolução, medidas, avaliações e avisos de dor. Ele não vê bem-estar nem alimentação.</li>
       <li><strong>Academia (My Gym):</strong> dados básicos de perfil (nome e foto) são visíveis dentro do ambiente da academia à qual o usuário pertence.</li>
       <li><strong>Gym Buddies:</strong> informações de perfil e treinos que o usuário optar por compartilhar ficam visíveis para outros usuários conectados nessa funcionalidade.</li>
-      <li><strong>Google / Firebase:</strong> o app utiliza Firebase Authentication, Firestore, Cloud Storage e Cloud Functions, serviços da Google LLC, que processam dados nos termos da <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>. Os dados podem ser armazenados em servidores fora do Brasil, com proteção equivalente exigida pela LGPD (art. 33).</li>
+      <li><strong>Clubes e atividades:</strong> nome, foto e mensagens ficam visíveis para os participantes. Atividades publicadas no mapa mostram o local escolhido.</li>
+      <li><strong>Denúncias:</strong> o conteúdo denunciado é lido pela equipe do Triunfo para decidir se ele deve ser removido.</li>
+      <li><strong>Google / Firebase:</strong> o app utiliza Firebase Authentication, Firestore, Cloud Storage, Cloud Functions, Cloud Messaging, Crashlytics, Analytics e Google Maps, serviços da Google LLC, que processam dados nos termos da <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>. O banco de dados fica em servidores nos Estados Unidos, o que é uma transferência internacional de dados nos termos do art. 33 da LGPD.</li>
       <li><strong>Exigência legal:</strong> dados podem ser divulgados quando exigido por lei, ordem judicial ou autoridade competente.</li>
     </ul>
 
@@ -248,7 +275,7 @@
       <li><strong>Correção:</strong> solicitar a atualização de dados incompletos, inexatos ou desatualizados.</li>
       <li><strong>Anonimização, bloqueio ou eliminação:</strong> requerer que dados desnecessários ou tratados em desconformidade sejam anonimizados, bloqueados ou excluídos.</li>
       <li><strong>Portabilidade:</strong> receber seus dados em formato estruturado.</li>
-      <li><strong>Revogação do consentimento:</strong> retirar consentimento a qualquer momento, sem prejuízo dos tratamentos realizados anteriormente.</li>
+      <li><strong>Revogação do consentimento:</strong> retirar o consentimento a qualquer momento, excluindo a conta no app ou pelo e-mail de contato, sem prejuízo dos tratamentos realizados anteriormente.</li>
       <li><strong>Exclusão da conta:</strong> solicitar a exclusão completa da conta e dos dados associados, pelo próprio aplicativo ou pelo e-mail de contato.</li>
       <li><strong>Petição à ANPD:</strong> peticionar à Autoridade Nacional de Proteção de Dados contra o controlador em caso de descumprimento desta política ou da LGPD.</li>
     </ul>
@@ -269,9 +296,10 @@
     <ul>
       <li>Dados de perfil e treinos são removidos do Firestore em até 30 dias.</li>
       <li>Fotos e arquivos armazenados no Cloud Storage são excluídos no mesmo prazo.</li>
-      <li>Logs de uso anonimizados podem ser retidos por até 12 meses para fins estatísticos.</li>
+      <li>Cópias de segurança do banco são apagadas automaticamente em até 7 dias.</li>
+      <li>Registros de uso sem identificação podem ser retidos por até 12 meses para fins estatísticos.</li>
     </ul>
-    <p>O usuário pode solicitar a exclusão da conta a qualquer momento pelo próprio aplicativo ou pelo e-mail de contato. Veja o passo a passo em <a href="delete-account.html">Exclusão de conta</a>.</p>
+    <p>O usuário pode solicitar a exclusão da conta a qualquer momento pelo próprio aplicativo ou pelo e-mail de contato. Veja também os <a href="terms.html">Termos de uso</a> e o passo a passo em <a href="delete-account.html">Exclusão de conta</a>.</p>
 
     <h2>Contato</h2>
     <p>Dúvidas, solicitações de titulares ou notificações de incidentes devem ser enviadas para:</p>
