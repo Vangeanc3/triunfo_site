@@ -124,7 +124,7 @@
     <div class="logo">Triunfo</div>
 
     <h1>Política de Privacidade</h1>
-    <p class="meta">Vigência: 4 de janeiro de 2027. Atualizada em 27 de dezembro de 2026</p>
+    <p class="meta">Vigência: 4 de janeiro de 2027. Atualizada em 28 de dezembro de 2026</p>
 
     <h2>Introdução</h2>
     <p>Esta Política de Privacidade descreve como o aplicativo Triunfo coleta, usa e protege os dados pessoais de seus usuários.</p>
@@ -145,8 +145,8 @@
         <tbody>
           <tr>
             <td>Identificação</td>
-            <td>Nome, e-mail, telefone, data de nascimento, gênero, foto de perfil e, para o personal, CREF</td>
-            <td>Cadastro e edição de perfil</td>
+            <td>Nome, e-mail, telefone, data de nascimento, gênero, foto de perfil e, para o personal, CREF. Na academia (My Gym), também o CPF, quando ela o usa para vincular o aluno</td>
+            <td>Cadastro, edição de perfil e vínculo com a academia</td>
           </tr>
           <tr>
             <td>Acesso</td>
@@ -174,8 +174,18 @@
             <td>Registro de treinos</td>
           </tr>
           <tr>
+            <td>Financeiro do personal</td>
+            <td>Chave Pix e nome do recebedor, valor, vencimento e pagamento das mensalidades de cada aluno</td>
+            <td>Preenchimento pelo personal</td>
+          </tr>
+          <tr>
+            <td>Exercícios do personal</td>
+            <td>Fotos e vídeos dos exercícios que o personal cria</td>
+            <td>Cadastro de exercícios próprios</td>
+          </tr>
+          <tr>
             <td>Localização</td>
-            <td>Localização aproximada do aparelho, para mostrar academias, atividades e personais por perto. O ponto de atendimento marcado pelo personal aparece no mapa</td>
+            <td>Localização aproximada do aparelho (no iPhone pode ser a exata, se você permitir), para mostrar academias, atividades e personais por perto. O ponto de atendimento marcado pelo personal aparece no mapa</td>
             <td>Uso do mapa, com a permissão do aparelho</td>
           </tr>
           <tr>
@@ -185,7 +195,7 @@
           </tr>
           <tr>
             <td>Dispositivo</td>
-            <td>Identificador para envio de notificações e registros de falhas do app</td>
+            <td>Identificador para envio de notificações, registros de falhas do app e a verificação de que o aplicativo é o original (Firebase App Check)</td>
             <td>Uso contínuo</td>
           </tr>
           <tr>
@@ -241,6 +251,11 @@
             <td>Consentimento (art. 7º, I)</td>
           </tr>
           <tr>
+            <td>Financeiro do personal</td>
+            <td>Controle das mensalidades pelo personal</td>
+            <td>Execução de contrato (art. 7º, V)</td>
+          </tr>
+          <tr>
             <td>Conversas, clubes e denúncias</td>
             <td>Funcionamento do chat e da comunidade, análise de denúncias e segurança</td>
             <td>Execução de contrato e legítimo interesse (art. 7º, V e IX)</td>
@@ -258,12 +273,13 @@
     <h2>Compartilhamento de dados</h2>
     <p>O Triunfo não vende dados pessoais. Os dados podem ser compartilhados nas seguintes situações:</p>
     <ul>
-      <li><strong>Personal trainer vinculado:</strong> o profissional cadastrado como seu personal vê treinos, evolução, medidas, avaliações e avisos de dor. Ele não vê bem-estar nem alimentação.</li>
+      <li><strong>Personal trainer vinculado:</strong> o profissional cadastrado como seu personal vê treinos, evolução, medidas, avaliações e avisos de dor. O aviso de treino concluído, com a dor informada, também chega a ele por notificação. Ele não vê bem-estar, alimentação nem as fotos de evolução que você guarda em Progresso.</li>
       <li><strong>Academia (My Gym):</strong> dados básicos de perfil (nome e foto) são visíveis dentro do ambiente da academia à qual o usuário pertence.</li>
       <li><strong>Gym Buddies:</strong> informações de perfil e treinos que o usuário optar por compartilhar ficam visíveis para outros usuários conectados nessa funcionalidade.</li>
       <li><strong>Clubes e atividades:</strong> nome, foto e mensagens ficam visíveis para os participantes. Atividades publicadas no mapa mostram o local escolhido.</li>
       <li><strong>Denúncias:</strong> o conteúdo denunciado é lido pela equipe do Triunfo para decidir se ele deve ser removido.</li>
-      <li><strong>Google / Firebase:</strong> o app utiliza Firebase Authentication, Firestore, Cloud Storage, Cloud Functions, Cloud Messaging, Crashlytics, Analytics e Google Maps, serviços da Google LLC, que processam dados nos termos da <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>. O banco de dados fica em servidores no Brasil, em São Paulo. Fotos, vídeos e outros arquivos, o login e parte dos serviços do Google podem ser processados nos Estados Unidos, o que é uma transferência internacional de dados nos termos do art. 33 da LGPD.</li>
+      <li><strong>Google / Firebase:</strong> o app utiliza Firebase Authentication, Firestore, Cloud Storage, Cloud Functions, Cloud Messaging, Crashlytics, Analytics, App Check e Google Maps (mapas e busca de academias), serviços da Google LLC, que processam dados nos termos da <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>. O banco de dados fica em servidores no Brasil, em São Paulo. Fotos, vídeos e outros arquivos, o login e parte dos serviços do Google podem ser processados nos Estados Unidos, o que é uma transferência internacional de dados nos termos do art. 33 da LGPD.</li>
+      <li><strong>OpenStreetMap:</strong> para achar academias por perto, o app envia a região do mapa ao serviço Overpass, do OpenStreetMap, sem o seu nome nem a sua conta.</li>
       <li><strong>Exigência legal:</strong> dados podem ser divulgados quando exigido por lei, ordem judicial ou autoridade competente.</li>
     </ul>
 
